@@ -1,0 +1,24 @@
+# AI 作業ドキュメント（公開しない）
+CLAUDE.md
+BUILD_LOG.md
+.claude/
+
+# Qiita 記事（Qiita 側で別途公開）
+article/
+
+# 生成データ・モデル（スクリプトで再構築する）
+*.bin
+*.pkl
+*.pt
+out-*/
+soseki_list.json
+soseki_corpus.txt
+data/soseki_char/soseki_corpus.txt
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Node (qiita-cli)
+node_modules/
